@@ -24,6 +24,7 @@ This file contains the **full list** of articles — the main [README](README.md
 ---  
 
 ## AI  
+- [I Didn’t Build an AI That Finds Bugs. I Built a Cage.](https://tanishqshah.medium.com/i-didnt-build-an-ai-that-finds-bugs-i-built-a-cage-93d6fbfd752d) by Tanishq Shah, Nov 28, 2026   
 - [Harness Engineering for Vulnerability Research (Slides)](https://grahamhelton.com/talks/2026-unprompted-harness-engineering/) 🔥) by Graham Helton, October 27, 2026  
 - [Introduction To Harness Engineering For Vulnerability Research](https://grahamhelton.github.io/harness-engineering-workshop-book/introduction.html) (🔥) by Graham Helton, October 27, 2026   
 - [Dearbhadh Retrospective](https://raesene.github.io/blog/2026/10/08/dearbhadh-retrospective/) by Rory Raesene, October 8, 2026
