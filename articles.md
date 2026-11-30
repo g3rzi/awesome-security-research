@@ -314,6 +314,7 @@ This file contains the **full list** of articles — the main [README](README.md
 ---
 
 ## 🌐 Identity  
+- [Keycloak CVE-2026-82968: One Email, the Wrong GitHub Identity](https://gikaku.net/2026/11/30/keycloak-cve-2026-82968-github-account-linking/) by He Wei, Nov 30, 20026  
 - [Keycloak Account Takeover - CVE-2026-19607](https://7ragnarok7.github.io/CVE-2026-19607/) by Anurag Mondal (7Ragnarok7), October 18, 2026  
 - [One Token to rule them all - obtaining Global Admin in every Entra ID tenant via Actor tokens](https://dirkjanm.io/obtaining-global-admin-in-every-entra-id-tenant-with-actor-tokens/) by Dirk-jan Mollema, September 17, 2025    
 - [Forging Passkeys: Exploring the FIDO2 / WebAuthn Attack Surface](https://nullpt.rs/forging-passkeys) by [vmfunc](https://x.com/vmfunc), June 20, 2025
