@@ -112,6 +112,7 @@ A curated collection of vulnerability research articles and blog posts.
 - [awesome-apisec](https://github.com/arainho/awesome-api-security) - A collection of awesome API Security tools and resources. 
 
 ### AI  
+- [defending-code-reference-harness](https://github.com/anthropics/defending-code-reference-harness) - Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize
 - [ARTEX](https://github.com/BaaRai/ARTEX) - Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. 
 - [SPLASH](https://github.com/incoai/splash) - A local inference engine for Apple silicon, built around the model.  
 - [trustmebro](https://github.com/DavidCarliez/trustmebro) - Bypass llm guardrails by confusing it with fabricated tool output.
