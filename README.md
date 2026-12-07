@@ -36,6 +36,7 @@ A curated collection of vulnerability research articles and blog posts.
 ---  
 
 ## Talks & Videos  
+- [DEF CON 34 - Main - Lessons from Building a Deterministic Agentic Web Pentest System - Albert Corzo](https://www.youtube.com/watch?v=GtMHEzv1U3E) by Albert Corzo, Nov 7, 2026  
 - [DEF CON 33 - HTTP 1 1 Must Die! The Desync Endgame - James 'albinowax' Kettle](https://www.youtube.com/watch?v=PUCyExOr3sE) (🔥) by James Kettle, Oct 11 2025  
 - [Splitting the Email Atom: Exploiting Parsers to Bypass Access Controls](https://www.youtube.com/watch?v=Uky45wwqsO4) (🔥🔥)  by Gareth Heyes, March 3, 2025
 - [BingBang: Hacking Bing.com (and much more) with Azure Active Directory ](https://www.youtube.com/watch?v=l4hA2eZuMF8) (🔥🔥) by Hillai Ben-Sasson (Wiz), Feb 20, 2024
